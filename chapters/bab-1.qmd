@@ -38,7 +38,7 @@ css: "style.css"                              # Styling tambahan
        style="width:16px;height:16px;vertical-align:middle;"> LinkedIn
 </a>
 <span style="margin:0 6px;">|</span>
-<a class="zoom-link" href="https://github.com/dsciencelabs" target="_blank" rel="noopener noreferrer"
+<a class="zoom-link" href="https://github.com/Nisriina26" target="_blank" rel="noopener noreferrer"
    style="display:inline-block;margin:0 8px;text-decoration:none;white-space:nowrap;">
   <img class="zoom-icon" src="https://cdn-icons-png.flaticon.com/512/25/25231.png"
        style="width:16px;height:16px;vertical-align:middle;"> GitHub
@@ -57,36 +57,6 @@ Mahasiswa baru **Sains Data** di **Institut Teknologi Sains Bandung (ITSB)** yan
 </p>
 
 </div>
-
----
-
-
-## Tujuan Pembelajaran
-
-Setelah menyelesaikan praktikum ini, mahasiswa mampu:
-
-1. Membedakan distribusi populasi, distribusi sampel, dan distribusi sampling.
-2. Menjelaskan sifat distribusi sampling dari rata-rata sampel ($\bar{x}$) dan proporsi sampel ($\hat{p}$).
-3. Menjelaskan dan mendemonstrasikan *Central Limit Theorem* (CLT) serta pengaruh ukuran sampel.
-4. Menghitung dan menafsirkan *standard error* serta membedakannya dari simpangan baku.
-5. Menghitung *point estimate*, *confidence interval* (untuk mean dan proporsi), dan *margin of error*, serta menafsirkannya dengan benar.
-6. Menentukan ukuran sampel minimum untuk mencapai *margin of error* tertentu.
-
-## Peta Alur Belajar
-
-| Tahap | Bagian | Fokus |
-|:-----:|:-------|:------|
-| 1 | Tiga Distribusi | Populasi, sampel, sampling |
-| 2 | Distribusi Sampling Rata-rata | $E(\bar{x}) = \mu$, $SE = \sigma/\sqrt{n}$ |
-| 3 | Central Limit Theorem | Bentuk distribusi sampling untuk berbagai populasi |
-| 4 | Distribusi Sampling Proporsi | $E(\hat{p}) = p$, syarat pendekatan normal |
-| 5 | Standard Error | SE vs SD; hukum akar kuadrat |
-| 6 | Estimasi | *Point estimate*, CI (z dan t), *margin of error* |
-| 7 | Ukuran Sampel | Menentukan $n$ minimum |
-| 8–9 | Studi Kasus & Latihan Mandiri | Survei adopsi QRIS |
-| 10–12 | Referensi Praktis | Kesalahan umum, cheat sheet R, glosarium |
-
-Praktikum ini hanya menggunakan **base R** (tidak memerlukan instalasi paket tambahan selain `knitr` untuk tabel).
 
 ---
 
@@ -810,9 +780,7 @@ t.test(ph)$conf.int
 5. Selang kepercayaan = *point estimate* ± nilai kritis × SE. Gunakan z bila $\sigma$ diketahui, t bila $\sigma$ ditaksir. Kepercayaan 95% adalah sifat **prosedur**, bukan peluang untuk satu selang.
 6. Ukuran sampel dapat direncanakan dari *margin of error* yang diinginkan – tetapi tidak dapat menyembuhkan bias sampling.
 
-::: {.callout-note}
 **Jembatan ke sesi berikutnya:** Tugas 2 latihan tadi bertanya, "jika mesin bekerja benar, seberapa jarang hasil seperti ini?" Pertanyaan itulah inti uji hipotesis di Pertemuan 10: $H_0$, $H_1$, tingkat signifikansi, *p-value*, dan kesalahan Tipe I dan II.
-:::
 
 ---
 

@@ -60,34 +60,6 @@ Mahasiswa baru **Sains Data** di **Institut Teknologi Sains Bandung (ITSB)** yan
 
 ---
 
-## Tujuan Pembelajaran
-
-Setelah menyelesaikan praktikum ini, mahasiswa mampu:
-
-1. Memilih uji yang tepat (z atau t; satu sampel, dua sampel independen, atau berpasangan) berdasarkan desain data.
-2. Melakukan **uji z satu sampel** dan **uji z dua sampel**.
-3. Melakukan **uji t satu sampel, uji t dua sampel independen** (pooled dan Welch), dan **uji t berpasangan**, baik secara manual maupun dengan t.test().
-4. Memeriksa **asumsi** masing-masing uji.
-5. Menafsirkan **statistik t/z, derajat bebas, p-value, selang kepercayaan,** dan **besar efek (Cohen’s d)**, lalu melaporkannya dengan benar.
-
-## Peta Alur Belajar
-
-| Tahap | Bagian | Fokus |
-|:---|:---|:---|
-| 1 | Memilih Uji | Pohon keputusan z vs t; satu, dua, berpasangan |
-| 2 | Uji z | Satu sampel; dua sampel |
-| 3 | Distribusi t dan Asumsinya | Derajat bebas; normalitas; ketahanan |
-| 4 | Uji t Satu Sampel | Membandingkan satu mean dengan target |
-| 5 | Uji t Independen | *Pooled* vs Welch; besar efek |
-| 6 | Uji t Berpasangan | Data *before-after*; mengapa pasangan penting |
-| 7 | Menafsirkan dan Melaporkan | Membaca *output* `t.test()` |
-| 8–9 | Studi Kasus & Latihan Mandiri | Evaluasi program pelatihan; dataset `sleep` dan `ToothGrowth` |
-| 10–12 | Referensi Praktis | Kesalahan umum, *cheat sheet* R, glosarium |
-
-Praktikum ini hanya menggunakan **base R** (tidak memerlukan instalasi paket tambahan).
-
----
-
 ## Memilih Uji yang Tepat
 
 ### Pertanyaan Kunci
